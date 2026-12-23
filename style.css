@@ -83,7 +83,7 @@ img { display: block; max-width: 100%; }
   object-fit: cover;
   border: clamp(8px, 1.25vw, 18px) solid #fffaf1;
   box-shadow: 0 8px 22px #3b25212b;
-  filter: grayscale(1);
+  filter: sepia(.14) saturate(1.28) brightness(1.16) contrast(1.03);
 }
 
 .hero-print--photo {
