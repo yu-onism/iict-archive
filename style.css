@@ -47,7 +47,7 @@ img { display: block; max-width: 100%; }
   align-content: center;
   min-height: clamp(325px, 39vw, 540px);
   padding: clamp(32px, 6vw, 80px) 0 clamp(27px, 4vw, 50px);
-  border-bottom: 1px solid var(--ink);
+  border-bottom: 1px solid var(--rule);
 }
 
 .hero h1 {
