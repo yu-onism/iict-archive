@@ -30,7 +30,7 @@ img { display: block; max-width: 100%; }
 .site-header {
   display: flex;
   align-items: center;
-  justify-content: space-between;
+  justify-content: flex-end;
   gap: 20px;
   min-height: 70px;
   border-bottom: 1px solid var(--rule);
@@ -56,9 +56,9 @@ img { display: block; max-width: 100%; }
   width: fit-content;
   max-width: 100%;
   margin: 0;
-  color: var(--pink);
+  color: rgb(230 104 162 / 65%);
   font-family: "Knewave", "Arial Black", cursive;
-  font-size: clamp(2.6rem, 10vw, 8.7rem);
+  font-size: clamp(3.25rem, 12vw, 10.75rem);
   font-weight: 400;
   line-height: .95;
   letter-spacing: -.045em;
@@ -66,12 +66,12 @@ img { display: block; max-width: 100%; }
 }
 
 .hero h1 span { display: block; }
-.hero h1 span + span { margin-left: clamp(10px, 6vw, 88px); }
+.hero h1 span + span { margin-left: clamp(36px, 11vw, 155px); }
 
 .hero-art {
   position: absolute;
   inset: 0 0 0 auto;
-  width: 40%;
+  width: 47%;
   pointer-events: none;
 }
 
@@ -81,13 +81,22 @@ img { display: block; max-width: 100%; }
   height: auto;
   aspect-ratio: 4 / 5;
   object-fit: cover;
-  border: clamp(4px, .65vw, 9px) solid #fffaf1;
+  border: clamp(8px, 1.25vw, 18px) solid #fffaf1;
   box-shadow: 0 8px 22px #3b25212b;
   filter: grayscale(1);
 }
 
-.hero-print--photo { inset: 10% auto auto 4%; transform: rotate(-10deg); }
-.hero-print--random { inset: auto 5% 14% auto; transform: rotate(11deg); }
+.hero-print--photo {
+  inset: 10% auto auto 4%;
+  object-position: center 78%;
+  transform: rotate(-10deg);
+}
+
+.hero-print--random {
+  inset: auto 5% 14% auto;
+  object-position: 44% center;
+  transform: rotate(11deg);
+}
 
 .hero-caption {
   position: relative;
@@ -104,7 +113,7 @@ img { display: block; max-width: 100%; }
   font-weight: 700;
 }
 
-.hero-caption span { color: var(--muted); font-weight: 500; }
+.hero-caption span { color: var(--muted); font-weight: 400; }
 
 .works { padding: clamp(38px, 6vw, 76px) 0 72px; scroll-margin-top: 16px; }
 
@@ -166,7 +175,7 @@ img { display: block; max-width: 100%; }
 @media (max-width: 620px) {
   .site-header { min-height: 58px; }
   .hero { min-height: 0; padding-top: 68px; }
-  .hero-art { width: 41%; }
+  .hero-art { width: 50%; }
   .hero-print--photo { top: 8%; }
   .hero-print--random { bottom: 21%; right: 8%; }
   .work-grid { grid-template-columns: 1fr; }
