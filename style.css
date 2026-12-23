@@ -1,118 +1,177 @@
-
-/* 전체 페이지 기본 설정 */
-* {
-  box-sizing: border-box;
+:root {
+  color-scheme: light;
+  --paper: #f5efe4;
+  --ink: #211c1b;
+  --muted: #625650;
+  --rule: #cbbdb2;
+  --pink: #c64779;
+  --sans: "DM Sans", "Noto Sans KR", "Malgun Gothic", sans-serif;
 }
 
-/* 페이지 배경과 글꼴 */
+*, *::before, *::after { box-sizing: border-box; }
+
 body {
   margin: 0;
-  min-height: 100vh;
-  padding: 60px 20px;
-  background: linear-gradient(135deg, #fff0f6, #ffe1ed);
-  font-family: Arial, "Malgun Gothic", sans-serif;
-  color: #6b3b52;
+  color: var(--ink);
+  background: var(--paper);
+  font-family: var(--sans);
+  word-break: keep-all;
 }
 
-/* 전체 콘텐츠를 감싸는 영역 */
-.container {
-  max-width: 800px;
-  margin: 0 auto;
-  padding: 55px 40px;
-  background-color: rgba(255, 255, 255, 0.8);
-  border: 2px solid #ffd0e1;
-  border-radius: 30px;
-  box-shadow: 0 12px 35px rgba(231, 132, 166, 0.15);
-  text-align: center;
+a { color: inherit; }
+a:focus-visible { outline: 2px solid var(--pink); outline-offset: 5px; }
+img { display: block; max-width: 100%; }
+
+.shell {
+  width: min(1120px, calc(100% - 2 * clamp(20px, 5vw, 72px)));
+  margin-inline: auto;
 }
 
-/* 메인 제목 */
-.main-title {
-  margin: 0 0 25px;
-  font-family: 'Jua', sans-serif;
-  font-size: 52px;
-  font-weight: 400;
-  color: #e66a9b;
-  line-height: 1.3;
-}
-
-/* 제목 아래 소개 문구 */
-.intro {
-  margin-bottom: 45px;
-  font-size: 18px;
-  color: #a66b83;
-  line-height: 1.7;
-}
-
-/* 과제 목록 */
-.assignment-list {
-  list-style: none;
-  padding: 0;
-  margin: 0;
+.site-header {
   display: flex;
-  flex-direction: column;
+  align-items: center;
+  justify-content: space-between;
   gap: 20px;
+  min-height: 70px;
+  border-bottom: 1px solid var(--rule);
 }
 
-/* 각각의 과제 카드 */
-.assignment-card {
-  background-color: #fff0f6;
-  border: 2px solid #ffd0e1;
-  border-radius: 20px;
-  transition: transform 0.2s, box-shadow 0.2s;
+.site-header nav { display: flex; gap: clamp(18px, 3vw, 36px); }
+.site-header a { text-decoration: none; font-size: .875rem; font-weight: 700; }
+.site-header a:hover { text-decoration: underline; text-underline-offset: .3em; }
+
+.hero {
+  position: relative;
+  isolation: isolate;
+  display: grid;
+  align-content: center;
+  min-height: clamp(325px, 39vw, 540px);
+  padding: clamp(32px, 6vw, 80px) 0 clamp(27px, 4vw, 50px);
+  border-bottom: 1px solid var(--ink);
 }
 
-/* 과제 카드 안의 링크 */
-.assignment-card a {
-  display: block;
-  padding: 25px 20px;
-  color: #d9578b;
-  font-size: 20px;
-  font-weight: bold;
-  text-decoration: none;
-  overflow-wrap: anywhere;
-}
-
-/* 마우스를 올렸을 때 카드 효과 */
-.assignment-card:hover {
-  transform: translateY(-5px);
-  box-shadow: 0 8px 20px rgba(230, 106, 155, 0.2);
-  background-color: #ffe1ed;
-}
-
-/* 키보드로 링크를 선택했을 때 */
-.assignment-card a:focus-visible {
-  outline: 3px solid #d9578b;
-  outline-offset: 4px;
-  border-radius: 18px;
-}
-
-/* 휴대폰 화면에 맞게 크기 조절 */
-@media (max-width: 600px) {
-  body {
-    padding: 25px 15px;
-  }
-
-  .container {
-    padding: 40px 20px;
-    border-radius: 22px;
-  }
-
-.main-title {
-  margin: 0 0 25px;
-  font-family: 'Jua', sans-serif;
-  font-size: 32px;
+.hero h1 {
+  position: relative;
+  z-index: 1;
+  width: fit-content;
+  max-width: 100%;
+  margin: 0;
+  color: var(--pink);
+  font-family: "Knewave", "Arial Black", cursive;
+  font-size: clamp(2.6rem, 10vw, 8.7rem);
   font-weight: 400;
-  color: #e66a9b;
-  line-height: 1.3;
+  line-height: .95;
+  letter-spacing: -.045em;
+  transform: rotate(-4deg);
 }
-  .intro {
-    font-size: 15px;
-    margin-bottom: 30px;
-  }
 
-  .assignment-card a {
-    font-size: 16px;
-    padding: 22px 15px;
-  }
+.hero h1 span { display: block; }
+.hero h1 span + span { margin-left: clamp(10px, 6vw, 88px); }
+
+.hero-art {
+  position: absolute;
+  inset: 0 0 0 auto;
+  width: 40%;
+  pointer-events: none;
+}
+
+.hero-print {
+  position: absolute;
+  width: min(70%, 245px);
+  height: auto;
+  aspect-ratio: 4 / 5;
+  object-fit: cover;
+  border: clamp(4px, .65vw, 9px) solid #fffaf1;
+  box-shadow: 0 8px 22px #3b25212b;
+  filter: grayscale(1);
+}
+
+.hero-print--photo { inset: 10% auto auto 4%; transform: rotate(-10deg); }
+.hero-print--random { inset: auto 5% 14% auto; transform: rotate(11deg); }
+
+.hero-caption {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 5px 16px;
+  width: fit-content;
+  max-width: 100%;
+  margin: clamp(30px, 5vw, 68px) 0 0;
+  padding: 4px 12px 4px 0;
+  background: var(--paper);
+  font-size: clamp(.8rem, 1.3vw, 1rem);
+  font-weight: 700;
+}
+
+.hero-caption span { color: var(--muted); font-weight: 500; }
+
+.works { padding: clamp(38px, 6vw, 76px) 0 72px; scroll-margin-top: 16px; }
+
+.section-heading {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 1rem;
+  padding-bottom: 14px;
+  margin-bottom: 20px;
+  border-bottom: 1px solid var(--rule);
+}
+
+.section-heading h2 { margin: 0; font-size: clamp(1.3rem, 2.2vw, 1.8rem); letter-spacing: -.045em; }
+.section-heading span { color: var(--muted); font-size: .85rem; }
+
+.work-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: clamp(34px, 5vw, 58px) clamp(20px, 3.5vw, 44px);
+}
+
+.work { min-width: 0; border-bottom: 1px solid var(--rule); }
+
+.work-image {
+  position: relative;
+  display: block;
+  aspect-ratio: 8 / 5;
+  overflow: hidden;
+}
+
+.work-image img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform .25s ease;
+}
+
+.work-image:hover img { transform: scale(1.025); }
+.work-image--photo img { object-position: center 83%; }
+.work-image--button img { object-fit: fill; }
+.work-image--button:hover img { transform: none; }
+.work-image--photo { background: #e8d2bb; }
+.work-image--random { background: #e8dfcb; }
+.work-image--button { background: #efdee3; }
+.work-image--visualization { background: #30242c; }
+
+.work-body { padding: 13px 0 18px; }
+.work-body p { margin: 7px 0; color: var(--muted); line-height: 1.6; font-size: .91rem; }
+.work-body .work-number { margin: 0 0 5px; color: #963357; font-weight: 700; letter-spacing: .04em; }
+.work-number span { margin-left: .45em; color: var(--muted); font-weight: 500; }
+.work-body h3 { margin: 0; font-size: clamp(1.08rem, 2.3vw, 1.65rem); letter-spacing: -.04em; }
+
+.work-links { display: flex; flex-wrap: wrap; gap: 8px 18px; margin-top: 12px; }
+.work-links a { padding-block: 4px; font-size: .875rem; font-weight: 600; text-underline-offset: .28em; }
+
+@media (max-width: 620px) {
+  .site-header { min-height: 58px; }
+  .hero { min-height: 0; padding-top: 68px; }
+  .hero-art { width: 41%; }
+  .hero-print--photo { top: 8%; }
+  .hero-print--random { bottom: 21%; right: 8%; }
+  .work-grid { grid-template-columns: 1fr; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .work-image img { transition: none; }
 }

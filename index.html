@@ -1,36 +1,101 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="ko">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <!-- TODO 1: 브라우저 탭에 보일 제목 --> 내 과제 아카이브
-  <title>내 과제 아카이브</title>
+  <meta name="description" content="정유원의 정보문화기술입문 p5.js 작품 포트폴리오">
+  <title>정유원의 스케치북</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Knewave&family=Noto+Sans+KR:wght@400;500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
-  <link href="https://fonts.googleapis.com/css2?family=Jua&display=swap" rel="stylesheet">
 </head>
 <body>
+  <header class="shell site-header">
+    <a href="./">정유원</a>
+    <nav aria-label="주 메뉴">
+      <a href="#works">작품</a>
+      <a href="https://github.com/yu-onism/iict-archive">GitHub <span aria-hidden="true">↗</span></a>
+    </nav>
+  </header>
 
-  <main class="container">
+  <main class="shell">
+    <section class="hero" aria-labelledby="portfolio-title">
+      <div class="hero-art" aria-hidden="true">
+        <img class="hero-print hero-print--photo" src="reports/images/hw1/figure-1.png" alt="" width="800" height="900">
+        <img class="hero-print hero-print--random" src="reports/images/hw2/figure-1.png" alt="" width="721" height="866">
+      </div>
+      <h1 id="portfolio-title" lang="en"><span>Yuwon’s</span><span>Sketchbook</span></h1>
+      <p class="hero-caption">정유원의 p5.js 포트폴리오 <span>2026 · 정보문화기술입문</span></p>
+    </section>
 
-    <!-- TODO 2: 이름 --> 
-    <h1 class="main-title">정유원의 과제 아카이브</h1>
+    <section id="works" class="works" aria-labelledby="works-title">
+      <div class="section-heading">
+        <h2 id="works-title">작품 모음</h2>
+        <span>4개 작품</span>
+      </div>
+      <div class="work-grid">
+        <article class="work">
+          <a class="work-image work-image--photo" href="assignment1/" aria-label="치즈 플래터 실행">
+            <img src="thumbnails/hw1.png" alt="나무 테이블 위의 치즈 플래터와 와인잔" width="1200" height="1600">
+          </a>
+          <div class="work-body">
+            <p class="work-number">01 <span>Photo</span></p>
+            <h3>치즈 플래터</h3>
+            <p>기본 도형을 겹치고 회전시켜 치즈와 와인이 놓인 테이블을 그렸다.</p>
+            <div class="work-links">
+              <a href="assignment1/" aria-label="치즈 플래터 실행">작품 실행 <span aria-hidden="true">↗</span></a>
+              <a href="reports/hw1.html" aria-label="치즈 플래터 보고서">보고서 <span aria-hidden="true">↗</span></a>
+            </div>
+          </div>
+        </article>
 
-    <!-- TODO 3: 한 줄 소개 --> 
-    <p class="intro">26-2 정보문화기술입문 p5.js 과제 모음</p>
+        <article class="work">
+          <a class="work-image work-image--random" href="assignment2/" aria-label="꿈꾸는 원숭이 실행">
+            <img src="thumbnails/hw2.png" alt="하얀 이불을 덮고 누워 있는 원숭이 인형" width="1200" height="675">
+          </a>
+          <div class="work-body">
+            <p class="work-number">02 <span>Random</span></p>
+            <h3>꿈꾸는 원숭이</h3>
+            <p>랜덤 함수로 원숭이의 표정, 꿈속 이모지, 이불 무늬를 바꾼다.</p>
+            <div class="work-links">
+              <a href="assignment2/" aria-label="꿈꾸는 원숭이 실행">작품 실행 <span aria-hidden="true">↗</span></a>
+              <a href="reports/hw2.html" aria-label="꿈꾸는 원숭이 보고서">보고서 <span aria-hidden="true">↗</span></a>
+            </div>
+          </div>
+        </article>
 
-    <!-- 과제 목록: href 는 과제 폴더 이름과 똑같이 (대소문자까지) -->
-    <ul class="assignment-list">
-      <!-- TODO 4: 과제 1 제목 --> photo 치즈플래터
-      <li class="assignment-card"><a href="assignment1/">Assignment 1 - 도형으로 그리기</a></li>
+        <article class="work">
+          <a class="work-image work-image--button" href="assignment3/" aria-label="치이카와 옷 입히기 실행">
+            <img src="thumbnails/hw3.png" alt="연두색 풀밭에 누워 있는 치이카와와 친구들" width="1200" height="1200" loading="lazy">
+          </a>
+          <div class="work-body">
+            <p class="work-number">03 <span>Button</span></p>
+            <h3>치이카와 옷 입히기</h3>
+            <p>마우스로 치마를 고르고 숫자 키로 액세서리를 바꿔 보는 피팅룸.</p>
+            <div class="work-links">
+              <a href="assignment3/" aria-label="치이카와 옷 입히기 실행">작품 실행 <span aria-hidden="true">↗</span></a>
+              <a href="reports/hw3.html" aria-label="치이카와 옷 입히기 보고서">보고서 <span aria-hidden="true">↗</span></a>
+            </div>
+          </div>
+        </article>
 
-      <!-- TODO 5: 과제 2 제목 --> random 원숭이
-      <li class="assignment-card"><a href="assignment2/">Assignment 2 - Random</a></li>
-
-    <!-- (선택) 과제 3을 추가할 때: 아래 줄의 주석을 풀고, assignment3 폴더를 넣는다 --> Button 치이카와
-      <li class="assignment-card"><a href="assignment3/">Assignment 3 - Button</a></li>
-    </ul>
-
+        <article class="work">
+          <a class="work-image work-image--visualization" href="assignment5/" aria-label="뮤지컬의 하이라이트는 언제 찾아오는가? 실행">
+            <img src="thumbnails/hw5.png" alt="스포트라이트를 받는 붉은 극장 커튼" width="1199" height="688" loading="lazy">
+          </a>
+          <div class="work-body">
+            <p class="work-number">05 <span>Visualization</span></p>
+            <h3>뮤지컬의 하이라이트는 언제 찾아오는가?</h3>
+            <p>유튜브 조회수로 인기 넘버가 작품의 어느 순서에 등장하는지 비교했다.</p>
+            <div class="work-links">
+              <a href="assignment5/" aria-label="뮤지컬의 하이라이트는 언제 찾아오는가? 실행">작품 실행 <span aria-hidden="true">↗</span></a>
+              <a href="reports/hw5.html" aria-label="뮤지컬의 하이라이트는 언제 찾아오는가? 보고서">보고서 <span aria-hidden="true">↗</span></a>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
   </main>
-
 </body>
 </html>

@@ -1,0 +1,450 @@
+{
+  "collectedAt": "2026-11-05",
+  "unit": "views",
+  "positionDefinition": "(index / (numberCount - 1)) * 100; ordinal position, not runtime",
+  "musicals": [
+    {
+      "name": "지킬앤하이드",
+      "color": "#E9A0A2",
+      "peakUrl": "https://youtu.be/uOWSnKwS7Ok?si=LuDBptpvJONJMBnv",
+      "numbers": [
+        {
+          "title": "Prologue",
+          "views": 270000
+        },
+        {
+          "title": "Lost in the Darkness",
+          "views": 700000
+        },
+        {
+          "title": "I Need to Know",
+          "views": 1130000
+        },
+        {
+          "title": "Facade1",
+          "views": 1090000
+        },
+        {
+          "title": "Take Me As I Am",
+          "views": 820000
+        },
+        {
+          "title": "No One Knows Who I Am",
+          "views": 290000
+        },
+        {
+          "title": "Bring on the Men",
+          "views": 430000
+        },
+        {
+          "title": "Now There is No Choice",
+          "views": 370000
+        },
+        {
+          "title": "This is the Moment",
+          "views": 2510000
+        },
+        {
+          "title": "The Transformation",
+          "views": 1070000
+        },
+        {
+          "title": "Alive1",
+          "views": 1420000
+        },
+        {
+          "title": "His Work and Nothing More",
+          "views": 600000
+        },
+        {
+          "title": "Someone Like You",
+          "views": 600000
+        },
+        {
+          "title": "Alive2",
+          "views": 1630000
+        },
+        {
+          "title": "Murder, Murder",
+          "views": 730000
+        },
+        {
+          "title": "Once Upon a Dream",
+          "views": 340000
+        },
+        {
+          "title": "In His Eyes",
+          "views": 470000
+        },
+        {
+          "title": "Dangerous Game",
+          "views": 620000
+        },
+        {
+          "title": "The Way Back",
+          "views": 600000
+        },
+        {
+          "title": "A New Life",
+          "views": 490000
+        },
+        {
+          "title": "The Confrontation",
+          "views": 3300000
+        },
+        {
+          "title": "The Wedding",
+          "views": 270000
+        },
+        {
+          "title": "Bows",
+          "views": 220000
+        }
+      ]
+    },
+    {
+      "name": "드라큘라",
+      "color": "#83C9C1",
+      "peakUrl": "https://youtu.be/n-lr2W80UAo?si=NdsyW2gLB3hlP5Va",
+      "numbers": [
+        {
+          "title": "Prologue",
+          "views": 31000
+        },
+        {
+          "title": "Solitary Man",
+          "views": 120000
+        },
+        {
+          "title": "Whitby Bay",
+          "views": 91000
+        },
+        {
+          "title": "Forever Young",
+          "views": 29000
+        },
+        {
+          "title": "Fresh Blood",
+          "views": 170000
+        },
+        {
+          "title": "The Master’s Song",
+          "views": 34000
+        },
+        {
+          "title": "Last Man Standing",
+          "views": 23000
+        },
+        {
+          "title": "How Do You Choose",
+          "views": 68000
+        },
+        {
+          "title": "The Mist",
+          "views": 31000
+        },
+        {
+          "title": "Loving You Keeps Me Alive",
+          "views": 180000
+        },
+        {
+          "title": "The Invitation",
+          "views": 20000
+        },
+        {
+          "title": "Life After Life",
+          "views": 220000
+        },
+        {
+          "title": "Please Don’t Make Me Love You",
+          "views": 86000
+        },
+        {
+          "title": "If I Had Wings",
+          "views": 210000
+        },
+        {
+          "title": "Mina’s Seduction",
+          "views": 120000
+        },
+        {
+          "title": "It’s Over",
+          "views": 140000
+        },
+        {
+          "title": "Before The Summer Ends",
+          "views": 18000
+        },
+        {
+          "title": "Train Sequence",
+          "views": 130000
+        },
+        {
+          "title": "Deep in the Darkest Night",
+          "views": 85000
+        },
+        {
+          "title": "The Longer I Live",
+          "views": 91000
+        },
+        {
+          "title": "At Last",
+          "views": 92000
+        },
+        {
+          "title": "Finale",
+          "views": 140000
+        },
+        {
+          "title": "Bows",
+          "views": 12000
+        }
+      ]
+    },
+    {
+      "name": "팬텀",
+      "color": "#C7D0D8",
+      "peakUrl": "https://youtu.be/dTCi6875-s0?si=5vIxZJUjDagbKIUC",
+      "numbers": [
+        {
+          "title": "Overture",
+          "views": 140000
+        },
+        {
+          "title": "Melodie de Paris",
+          "views": 82000
+        },
+        {
+          "title": "Phantom’s Entrance",
+          "views": 56000
+        },
+        {
+          "title": "Dressing for the Night",
+          "views": 55000
+        },
+        {
+          "title": "Where in the World",
+          "views": 340000
+        },
+        {
+          "title": "The Place is Mine",
+          "views": 44000
+        },
+        {
+          "title": "Home",
+          "views": 44000
+        },
+        {
+          "title": "The Music Lessons",
+          "views": 28000
+        },
+        {
+          "title": "You are Music",
+          "views": 110000
+        },
+        {
+          "title": "The Bistro",
+          "views": 38000
+        },
+        {
+          "title": "Christine",
+          "views": 22000
+        },
+        {
+          "title": "What Will I Do",
+          "views": 430000
+        },
+        {
+          "title": "1막 Finale",
+          "views": 25000
+        },
+        {
+          "title": "막간 음악",
+          "views": 15000
+        },
+        {
+          "title": "Without Your Music",
+          "views": 110000
+        },
+        {
+          "title": "Where in the World (Reprise)",
+          "views": 100000
+        },
+        {
+          "title": "I Will Find You",
+          "views": 14000
+        },
+        {
+          "title": "My Mother Bore Me",
+          "views": 23000
+        },
+        {
+          "title": "My True Love",
+          "views": 40000
+        },
+        {
+          "title": "Hear My Tragic Tale (Reprise)",
+          "views": 210000
+        },
+        {
+          "title": "You are My Own",
+          "views": 50000
+        },
+        {
+          "title": "Finale",
+          "views": 15000
+        }
+      ]
+    },
+    {
+      "name": "프랑켄슈타인",
+      "color": "#F0C785",
+      "peakUrl": "https://youtu.be/OziNJtktkw4?si=5nyNfjrXpfD9GGF1",
+      "numbers": [
+        {
+          "title": "Overture",
+          "views": 30000
+        },
+        {
+          "title": "The Only Future",
+          "views": 220000
+        },
+        {
+          "title": "A Monologue",
+          "views": 54000
+        },
+        {
+          "title": "The Murderer",
+          "views": 78000
+        },
+        {
+          "title": "Why do I",
+          "views": 51000
+        },
+        {
+          "title": "In You Dream",
+          "views": 280000
+        },
+        {
+          "title": "The Great History of The Creation of Life Begins",
+          "views": 90000
+        },
+        {
+          "title": "The World of Men",
+          "views": 36000
+        },
+        {
+          "title": "You Are a Monster",
+          "views": 16000
+        },
+        {
+          "title": "The Other Side of The World",
+          "views": 90000
+        },
+        {
+          "title": "What It Means To Live",
+          "views": 63000
+        },
+        {
+          "title": "I am The Monster",
+          "views": 62000
+        },
+        {
+          "title": "When That Day Comes",
+          "views": 22000
+        },
+        {
+          "title": "Overture",
+          "views": 48000
+        },
+        {
+          "title": "The Wounded",
+          "views": 19000
+        }
+      ]
+    },
+    {
+      "name": "물랑루즈",
+      "color": "#E9A6C9",
+      "peakUrl": "https://youtu.be/pbKxFwq00i0?si=2kxQ-t90kD90i8Z4",
+      "numbers": [
+        {
+          "title": "Welcome To The Moulin Rouge!",
+          "views": 3410000
+        },
+        {
+          "title": "Truth Beauty Freedom Love",
+          "views": 870000
+        },
+        {
+          "title": "The Sparkling Diamond",
+          "views": 1450000
+        },
+        {
+          "title": "Shut Up And Raise Your Glass",
+          "views": 1500000
+        },
+        {
+          "title": "Firework",
+          "views": 900000
+        },
+        {
+          "title": "Your Song",
+          "views": 1640000
+        },
+        {
+          "title": "So Exciting!",
+          "views": 690000
+        },
+        {
+          "title": "Sympathy For The Duke",
+          "views": 570000
+        },
+        {
+          "title": "Nature Boy",
+          "views": 500000
+        },
+        {
+          "title": "Elephant Love Medley",
+          "views": 2370000
+        },
+        {
+          "title": "Backstage Romance",
+          "views": 3350000
+        },
+        {
+          "title": "Come What May",
+          "views": 980000
+        },
+        {
+          "title": "Only Girl In A Material World",
+          "views": 770000
+        },
+        {
+          "title": "Chandelier",
+          "views": 1010000
+        },
+        {
+          "title": "El Tango De Roxanne",
+          "views": 3480000
+        },
+        {
+          "title": "Crazy Rolling",
+          "views": 1610000
+        },
+        {
+          "title": "Your Song Reprise",
+          "views": 650000
+        },
+        {
+          "title": "Finale",
+          "views": 460000
+        },
+        {
+          "title": "More More More!",
+          "views": 720000
+        }
+      ]
+    }
+  ]
+}
