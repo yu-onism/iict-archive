@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{{ page.title | escape }} · Yuwon's Archive</title>
+  <link rel="stylesheet" href="{{ '/style.css' | relative_url }}?v=report-layout">
+</head>
+<body>
+  <header class="report-shell">
+    <nav class="report-nav" aria-label="보고서 메뉴">
+      <a href="{{ '/' | relative_url }}#works">← 작품 모음</a>
+      <a href="https://raw.githubusercontent.com/yu-onism/iict-archive/main/{{ page.path }}">마크다운 원본 (.md)</a>
+    </nav>
+  </header>
+  <main class="report-shell report-body">
+    {{ content }}
+  </main>
+</body>
+</html>
